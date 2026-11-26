@@ -41,6 +41,12 @@
 
 ### 📚 Обучение
 
+<a href="./certificates/certificate.png">
+  <img src="./certificates/certificate.png" width="400">
+</a>
+<a href="./certificates/Рекомендация.png">
+  <img src="./certificates/Рекомендация.png" width="400">
+</a>
 <a href="./certificates/SQL.pdf">
   <img src="./certificates/SQL.png" width="400">
 </a>
